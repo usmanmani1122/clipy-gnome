@@ -1,0 +1,10 @@
+{
+  "uuid": "clipy-gnome@usmanmani1122",
+  "name": "Clipy",
+  "description": "Clipy's clipboard history and snippet menus for GNOME: a menu at the pointer from a hotkey, history in numbered folders, snippets, search, image and color previews. A port of Clipy for macOS (MIT).",
+  "shell-version": ["50"],
+  "session-modes": ["user", "unlock-dialog"],
+  "settings-schema": "org.gnome.shell.extensions.clipy-gnome",
+  "url": "https://github.com/usmanmani1122/clipy-gnome",
+  "version-name": "0.1.0"
+}

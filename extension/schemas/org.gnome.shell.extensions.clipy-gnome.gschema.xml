@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.clipy-gnome" path="/org/gnome/shell/extensions/clipy-gnome/">
+    <key name="max-history-size" type="i">
+      <default>30</default>
+    </key>
+    <key name="paste-automatically" type="b">
+      <default>true</default>
+    </key>
+    <key name="reorder-after-pasting" type="b">
+      <default>true</default>
+    </key>
+    <key name="show-status-icon" type="b">
+      <default>true</default>
+    </key>
+    <key name="confirm-clear-history" type="b">
+      <default>true</default>
+    </key>
+    <key name="clear-on-quit" type="b">
+      <default>false</default>
+    </key>
+    <key name="clear-periodically" type="b">
+      <default>false</default>
+    </key>
+    <key name="clear-interval" type="i">
+      <default>3600</default>
+    </key>
+    <key name="allow-duplicates" type="b">
+      <default>true</default>
+    </key>
+    <key name="overwrite-duplicates" type="b">
+      <default>true</default>
+    </key>
+    <key name="inline-items" type="i">
+      <default>0</default>
+    </key>
+    <key name="items-per-folder" type="i">
+      <default>10</default>
+    </key>
+    <key name="max-title-length" type="i">
+      <default>20</default>
+    </key>
+    <key name="numbers-start-at-zero" type="b">
+      <default>false</default>
+    </key>
+    <key name="mark-with-numbers" type="b">
+      <default>true</default>
+    </key>
+    <key name="numeric-key-equivalents" type="b">
+      <default>false</default>
+    </key>
+    <key name="snippets-above-history" type="b">
+      <default>false</default>
+    </key>
+    <key name="highlight-first-item" type="b">
+      <default>true</default>
+    </key>
+    <key name="show-search-bar" type="b">
+      <default>false</default>
+    </key>
+    <key name="show-clear-history-item" type="b">
+      <default>true</default>
+    </key>
+    <key name="show-tool-tips" type="b">
+      <default>true</default>
+    </key>
+    <key name="max-tool-tip-length" type="i">
+      <default>200</default>
+    </key>
+    <key name="show-images" type="b">
+      <default>true</default>
+    </key>
+    <key name="thumbnail-width" type="i">
+      <default>100</default>
+    </key>
+    <key name="thumbnail-height" type="i">
+      <default>32</default>
+    </key>
+    <key name="show-color-preview" type="b">
+      <default>true</default>
+    </key>
+    <key name="color-bare-hex" type="b">
+      <default>true</default>
+    </key>
+    <key name="color-css-names" type="b">
+      <default>false</default>
+    </key>
+    <key name="enabled-kinds" type="as">
+      <default>['string', 'rtf', 'html', 'pdf', 'filenames', 'url', 'image']</default>
+    </key>
+    <key name="ignore-concealed" type="b">
+      <default>false</default>
+    </key>
+    <key name="excluded-apps" type="as">
+      <default>[]</default>
+    </key>
+    <key name="terminal-apps" type="as">
+      <default>['org.gnome.Ptyxis', 'org.gnome.Terminal', 'org.gnome.Console', 'kitty', 'Alacritty', 'com.mitchellh.ghostty', 'org.wezfurlong.wezterm', 'foot', 'com.gexperts.Tilix', 'terminator', 'org.kde.konsole', 'xterm']</default>
+    </key>
+    <key name="hotkey-main" type="s">
+      <default>'&lt;Control&gt;&lt;Super&gt;&lt;Alt&gt;v'</default>
+    </key>
+    <key name="hotkey-history" type="s">
+      <default>'&lt;Control&gt;&lt;Super&gt;&lt;Alt&gt;h'</default>
+    </key>
+    <key name="hotkey-snippets" type="s">
+      <default>'&lt;Control&gt;&lt;Super&gt;&lt;Alt&gt;b'</default>
+    </key>
+    <key name="hotkey-edit-snippets" type="s">
+      <default>''</default>
+    </key>
+    <key name="hotkey-clear-history" type="s">
+      <default>''</default>
+    </key>
+    <key name="hotkey-settings" type="s">
+      <default>''</default>
+    </key>
+    <key name="paste-plain-text" type="b">
+      <default>true</default>
+    </key>
+    <key name="paste-plain-text-modifier" type="i">
+      <default>0</default>
+    </key>
+    <key name="delete-history" type="b">
+      <default>false</default>
+    </key>
+    <key name="delete-history-modifier" type="i">
+      <default>0</default>
+    </key>
+    <key name="paste-and-delete" type="b">
+      <default>false</default>
+    </key>
+    <key name="paste-and-delete-modifier" type="i">
+      <default>0</default>
+    </key>
+    <key name="observe-screenshots" type="b">
+      <default>false</default>
+    </key>
+    <key name="clear-history-request" type="i">
+      <default>0</default>
+    </key>
+    <key name="prefs-page" type="s">
+      <default>''</default>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,49 @@
+.clipy-menu .popup-menu-content {
+  max-width: 560px;
+}
+
+.clipy-header {
+  font-size: 0.85em;
+  font-weight: bold;
+  color: rgba(255, 255, 255, 0.55);
+  padding-top: 4px;
+  padding-bottom: 2px;
+}
+
+.clipy-item {
+  spacing: 8px;
+}
+
+.clipy-key {
+  font-feature-settings: 'tnum';
+  color: rgba(255, 255, 255, 0.55);
+  padding-left: 12px;
+}
+
+.clipy-thumbnail {
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 2px;
+}
+
+.clipy-swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.clipy-search {
+  min-width: 260px;
+}
+
+.clipy-tool-tip {
+  background-color: rgba(30, 30, 30, 0.95);
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  max-width: 480px;
+  font-size: 0.9em;
+}
